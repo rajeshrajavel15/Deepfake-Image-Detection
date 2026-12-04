@@ -1,0 +1,12 @@
+﻿__pycache__/
+Input Images/
+dataset/
+additional_dataset/
+external_test/
+region_dataset/
+region_dataset_split/
+unknown_images/
+outputs/
+.env
+.streamlit/secrets.toml
+Image 10.jpeg
